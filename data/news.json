@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-11-28T13:18:50.229904+00:00",
+  "updated_at": "2026-11-28T21:05:35.866389+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/nov/21/newcastle-united-v-arsenal-premier-league-live",
-      "seen_at": "2026-11-21T17:25:54.001428+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/nov/21/chelsea-v-leeds-tottenham-v-ipswich-and-more-football-clockwatch-live",
-      "seen_at": "2026-11-21T17:25:58.008699+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/nov/21/tottenham-ipswich-premier-league-match-report",
-      "seen_at": "2026-11-21T17:26:00.464372+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ckx28w9ree9vo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-21T22:16:37.338910+00:00"
@@ -182,6 +170,10 @@
     {
       "id": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
       "seen_at": "2026-11-28T13:18:50.229904+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-11-28T21:05:35.866389+00:00"
     }
   ],
   "published": {
