@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-11-28T21:05:35.866389+00:00",
+  "updated_at": "2026-11-29T01:58:33.328070+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ckx28w9ree9vo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-21T22:16:37.338910+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/nov/21/liverpool-chelsea-london-city-lionesses-crystal-palace-wsl",
-      "seen_at": "2026-11-21T22:16:39.586591+00:00"
-    },
     {
       "id": "https://www.espn.com/soccer/story/_/id/50553100/arsenal-collapse-newcastle-premier-league",
       "seen_at": "2026-11-22T02:18:04.537851+00:00"
@@ -174,6 +166,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-28T21:05:35.866389+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-11-29T01:58:17.213985+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-11-29T01:58:31.137071+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+      "seen_at": "2026-11-29T01:58:33.328070+00:00"
     }
   ],
   "published": {
