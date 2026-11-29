@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-11-29T10:00:14.650344+00:00",
+  "updated_at": "2026-11-29T18:41:18.193854+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/nov/22/liverpool-v-manchester-united-premier-league-live",
-      "seen_at": "2026-11-22T17:33:19.896235+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwj05z6npze4o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-22T17:33:21.797020+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/nov/22/european-football-barcelona-villarreal-juventus-milan-inter",
-      "seen_at": "2026-11-22T17:33:45.841138+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cx30g83716lzo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-22T22:44:52.911631+00:00"
@@ -170,6 +158,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-29T10:00:14.650344+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+      "seen_at": "2026-11-29T18:40:04.384743+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-11-29T18:41:18.193854+00:00"
     }
   ],
   "published": {
