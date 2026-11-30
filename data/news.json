@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-11-30T09:06:32.961607+00:00",
+  "updated_at": "2026-11-30T22:24:57.385055+00:00",
   "events": [],
   "articles": [
     {
@@ -166,6 +166,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-30T09:06:32.961607+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+      "seen_at": "2026-11-30T22:24:14.475625+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-11-30T22:24:36.844186+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+      "seen_at": "2026-11-30T22:24:57.385055+00:00"
     }
   ],
   "published": {
