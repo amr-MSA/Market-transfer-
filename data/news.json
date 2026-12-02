@@ -1,32 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-01T11:01:45.197992+00:00",
+  "updated_at": "2026-12-02T08:46:03.608958+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/nov/24/arsenal-v-borussia-dortmund-champions-league-live",
-      "seen_at": "2026-11-24T20:37:25.387067+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/nov/24/manchester-city-v-napoli-real-madrid-v-psv-champions-league-clockwatch-live",
-      "seen_at": "2026-11-24T20:38:12.910465+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/nov/24/galatasaray-aston-villa-champions-league-match-report",
-      "seen_at": "2026-11-24T20:38:33.727160+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-25T03:43:39.520971+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c3ewv0kdjlp9o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-25T03:43:45.219159+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cj3vgdp2edpxo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-25T03:44:01.275746+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cv8e04ll9dd3o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-25T13:32:26.065566+00:00"
