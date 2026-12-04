@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-04T07:15:31.037560+00:00",
+  "updated_at": "2026-12-04T16:00:24.239882+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-27T14:27:16.396696+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/nov/27/premier-league-news-levski-fans-marseille-violence-football",
-      "seen_at": "2026-11-27T14:27:26.499866+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cw7726543kyzo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-27T14:27:34.656028+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
       "seen_at": "2026-11-27T22:51:31.533010+00:00"
@@ -130,6 +118,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmz6qy17qd0xo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-04T07:15:31.037560+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+      "seen_at": "2026-12-04T16:00:21.009817+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-04T16:00:22.779177+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+      "seen_at": "2026-12-04T16:00:24.239882+00:00"
     }
   ],
   "published": {
