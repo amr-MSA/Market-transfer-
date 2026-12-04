@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-03T10:42:58.291231+00:00",
+  "updated_at": "2026-12-04T07:15:31.037560+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmq5v84vw818o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-26T22:58:18.375692+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/nov/26/sunderland-jagiellonia-bialystok-europa-league-match-report",
-      "seen_at": "2026-11-26T22:58:40.098187+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqr7g49ej14ko?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-27T04:50:24.894470+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-27T14:27:16.396696+00:00"
@@ -134,6 +122,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-01T11:01:45.197992+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-04T07:15:30.420128+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmz6qy17qd0xo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-04T07:15:31.037560+00:00"
     }
   ],
   "published": {
