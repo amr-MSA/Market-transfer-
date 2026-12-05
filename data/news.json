@@ -1,12 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-05T13:25:57.462295+00:00",
+  "updated_at": "2026-12-05T21:25:10.949560+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-28T21:05:35.866389+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-11-29T01:58:17.213985+00:00"
@@ -126,6 +122,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-05T13:25:57.462295+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "seen_at": "2026-12-05T21:23:59.156281+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-05T21:24:35.517962+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-05T21:25:10.949560+00:00"
     }
   ],
   "published": {
