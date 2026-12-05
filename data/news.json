@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-04T23:07:21.338036+00:00",
+  "updated_at": "2026-12-05T04:14:56.008793+00:00",
   "events": [],
   "articles": [
     {
@@ -126,6 +126,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-04T23:07:21.338036+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-05T04:14:54.192940+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "seen_at": "2026-12-05T04:14:56.008793+00:00"
     }
   ],
   "published": {
