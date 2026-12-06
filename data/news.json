@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-05T21:25:10.949560+00:00",
+  "updated_at": "2026-12-06T02:30:22.761065+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-29T01:58:17.213985+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-11-29T01:58:31.137071+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
-      "seen_at": "2026-11-29T01:58:33.328070+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
       "seen_at": "2026-11-29T09:59:56.884327+00:00"
@@ -134,6 +122,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-05T21:25:10.949560+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-06T02:30:19.231465+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+      "seen_at": "2026-12-06T02:30:20.898883+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-06T02:30:22.761065+00:00"
     }
   ],
   "published": {
