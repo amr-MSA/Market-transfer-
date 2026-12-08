@@ -1,12 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-08T07:54:32.649436+00:00",
+  "updated_at": "2026-12-08T19:57:25.834594+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-01T11:01:45.197992+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-04T07:15:30.420128+00:00"
@@ -106,6 +102,18 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
       "seen_at": "2026-12-07T22:47:53.305661+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "seen_at": "2026-12-08T19:56:43.071833+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
+      "seen_at": "2026-12-08T19:57:07.226091+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
+      "seen_at": "2026-12-08T19:57:25.834594+00:00"
     }
   ],
   "published": {
