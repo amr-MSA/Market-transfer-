@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-09T04:33:21.121459+00:00",
+  "updated_at": "2026-12-09T18:19:05.471940+00:00",
   "events": [],
   "articles": [
     {
@@ -126,6 +126,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-09T04:33:07.509505+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+      "seen_at": "2026-12-09T18:19:01.598168+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-09T18:19:03.592874+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-09T18:19:05.471940+00:00"
     }
   ],
   "published": {
