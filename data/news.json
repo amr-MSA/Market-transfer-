@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-08T19:57:25.834594+00:00",
+  "updated_at": "2026-12-09T04:33:21.121459+00:00",
   "events": [],
   "articles": [
     {
@@ -114,6 +114,18 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
       "seen_at": "2026-12-08T19:57:25.834594+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-09T04:32:39.654149+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-09T04:33:06.463891+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-09T04:33:07.509505+00:00"
     }
   ],
   "published": {
@@ -716,6 +728,27 @@
       },
       "published_at": "2026-11-13T22:50:22.571956+00:00",
       "updated_at": "2026-11-13T22:50:22.571956+00:00",
+      "media": null
+    },
+    "417e293c871ac61af27c10db": {
+      "type": "نتيجة",
+      "from": "Manchester United",
+      "to": null,
+      "player": null,
+      "person": null,
+      "entity_type": "match",
+      "article_id": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "target_channel_ids": [
+        "-1003938445195",
+        "@limitless_dv"
+      ],
+      "event_id": "417e293c871ac61af27c10db",
+      "delivery": {
+        "-1003938445195": "SENT",
+        "@limitless_dv": "SENT"
+      },
+      "published_at": "2026-12-09T04:33:21.121459+00:00",
+      "updated_at": "2026-12-09T04:33:21.121459+00:00",
       "media": null
     }
   }
