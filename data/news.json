@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-09T18:19:05.471940+00:00",
+  "updated_at": "2026-12-10T07:42:58.977620+00:00",
   "events": [],
   "articles": [
     {
@@ -138,6 +138,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-09T18:19:05.471940+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-10T07:42:52.112223+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-10T07:42:58.977620+00:00"
     }
   ],
   "published": {
