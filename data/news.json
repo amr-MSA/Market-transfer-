@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-11T00:42:46.419692+00:00",
+  "updated_at": "2026-12-11T15:51:10.205251+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-04T07:15:30.420128+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmz6qy17qd0xo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-04T07:15:31.037560+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
       "seen_at": "2026-12-04T16:00:21.009817+00:00"
@@ -158,6 +150,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-11T00:42:46.419692+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
+      "seen_at": "2026-12-11T15:50:57.003703+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+      "seen_at": "2026-12-11T15:51:02.313192+00:00"
+    },
+    {
+      "id": "https://www.espn.com/soccer/story/_/id/50717362/2027-womens-world-cup-draw-live-updates-uswnt",
+      "seen_at": "2026-12-11T15:51:10.205251+00:00"
     }
   ],
   "published": {
