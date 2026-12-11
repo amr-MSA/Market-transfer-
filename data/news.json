@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-10T07:42:58.977620+00:00",
+  "updated_at": "2026-12-11T00:42:46.419692+00:00",
   "events": [],
   "articles": [
     {
@@ -146,6 +146,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-10T07:42:58.977620+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-11T00:42:40.869166+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+      "seen_at": "2026-12-11T00:42:41.814387+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-11T00:42:46.419692+00:00"
     }
   ],
   "published": {
@@ -769,6 +781,27 @@
       },
       "published_at": "2026-12-09T04:33:21.121459+00:00",
       "updated_at": "2026-12-09T04:33:21.121459+00:00",
+      "media": null
+    },
+    "112a842dd5fabcc773e61e2a": {
+      "type": "مباراة",
+      "from": "Fulham",
+      "to": null,
+      "player": null,
+      "person": null,
+      "entity_type": "club",
+      "article_id": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+      "target_channel_ids": [
+        "-1003938445195",
+        "@limitless_dv"
+      ],
+      "event_id": "112a842dd5fabcc773e61e2a",
+      "delivery": {
+        "-1003938445195": "SENT",
+        "@limitless_dv": "SENT"
+      },
+      "published_at": "2026-12-11T00:42:45.083817+00:00",
+      "updated_at": "2026-12-11T00:42:45.083817+00:00",
       "media": null
     }
   }
