@@ -1,36 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-11T15:51:10.205251+00:00",
+  "updated_at": "2026-12-12T07:53:56.080684+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
-      "seen_at": "2026-12-04T16:00:21.009817+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-04T16:00:22.779177+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-      "seen_at": "2026-12-04T16:00:24.239882+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-04T23:07:14.920185+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-04T23:07:21.338036+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-05T04:14:54.192940+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
-      "seen_at": "2026-12-05T04:14:56.008793+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
       "seen_at": "2026-12-05T13:25:47.378794+00:00"
