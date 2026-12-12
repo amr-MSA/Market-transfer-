@@ -1,32 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-12T07:53:56.080684+00:00",
+  "updated_at": "2026-12-12T23:31:44.650756+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
-      "seen_at": "2026-12-05T13:25:47.378794+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
-      "seen_at": "2026-12-05T13:25:53.064944+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-05T13:25:57.462295+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-      "seen_at": "2026-12-05T21:23:59.156281+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-05T21:24:35.517962+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-05T21:25:10.949560+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-06T02:30:19.231465+00:00"
@@ -134,6 +110,18 @@
     {
       "id": "https://www.espn.com/soccer/story/_/id/50717362/2027-womens-world-cup-draw-live-updates-uswnt",
       "seen_at": "2026-12-11T15:51:10.205251+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+      "seen_at": "2026-12-12T23:31:41.653704+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-12T23:31:43.207913+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-12T23:31:44.650756+00:00"
     }
   ],
   "published": {
