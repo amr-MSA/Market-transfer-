@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-12T23:31:44.650756+00:00",
+  "updated_at": "2026-12-13T10:13:08.695143+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-06T02:30:19.231465+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
-      "seen_at": "2026-12-06T02:30:20.898883+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-06T02:30:22.761065+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-06T10:47:33.469458+00:00"
@@ -122,6 +110,10 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-12T23:31:44.650756+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
+      "seen_at": "2026-12-13T10:13:08.695143+00:00"
     }
   ],
   "published": {
