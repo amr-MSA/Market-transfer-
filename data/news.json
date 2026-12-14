@@ -1,28 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-13T10:13:08.695143+00:00",
+  "updated_at": "2026-12-14T01:55:44.005000+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-06T10:47:33.469458+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-06T10:47:44.122377+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-07T00:51:00.775631+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-07T00:51:36.898683+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
-      "seen_at": "2026-12-07T00:51:38.846237+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
       "seen_at": "2026-12-07T22:46:40.959368+00:00"
@@ -114,6 +94,18 @@
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
       "seen_at": "2026-12-13T10:13:08.695143+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-14T01:55:40.970288+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-14T01:55:42.428961+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
+      "seen_at": "2026-12-14T01:55:44.005000+00:00"
     }
   ],
   "published": {
