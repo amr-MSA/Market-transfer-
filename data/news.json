@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-14T16:48:02.796819+00:00",
+  "updated_at": "2026-12-15T13:06:51.997727+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
-      "seen_at": "2026-12-07T22:46:40.959368+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
-      "seen_at": "2026-12-07T22:47:53.305661+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
       "seen_at": "2026-12-08T19:56:43.071833+00:00"
@@ -106,6 +98,18 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
       "seen_at": "2026-12-14T01:55:44.005000+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-15T13:04:49.090584+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-15T13:05:18.781966+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-15T13:06:51.997727+00:00"
     }
   ],
   "published": {
