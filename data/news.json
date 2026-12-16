@@ -1,32 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-15T13:06:51.997727+00:00",
+  "updated_at": "2026-12-16T06:27:39.199488+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-      "seen_at": "2026-12-08T19:56:43.071833+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
-      "seen_at": "2026-12-08T19:57:07.226091+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
-      "seen_at": "2026-12-08T19:57:25.834594+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-09T04:32:39.654149+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-09T04:33:06.463891+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-09T04:33:07.509505+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
       "seen_at": "2026-12-09T18:19:01.598168+00:00"
