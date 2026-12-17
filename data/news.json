@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-17T16:44:10.221249+00:00",
+  "updated_at": "2026-12-17T20:51:07.082806+00:00",
   "events": [],
   "articles": [
     {
@@ -94,6 +94,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-17T10:21:17.951927+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+      "seen_at": "2026-12-17T20:50:48.219972+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+      "seen_at": "2026-12-17T20:51:07.082806+00:00"
     }
   ],
   "published": {
