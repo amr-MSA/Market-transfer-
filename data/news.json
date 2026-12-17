@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-17T03:28:12.419715+00:00",
+  "updated_at": "2026-12-17T10:21:17.951927+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-10T07:42:52.112223+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-10T07:42:58.977620+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-11T00:42:40.869166+00:00"
@@ -90,6 +82,18 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
       "seen_at": "2026-12-16T23:33:13.665809+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-17T10:21:12.062024+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-17T10:21:16.274243+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-17T10:21:17.951927+00:00"
     }
   ],
   "published": {
