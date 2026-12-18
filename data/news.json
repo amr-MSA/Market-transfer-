@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-18T10:36:31.242856+00:00",
+  "updated_at": "2026-12-18T16:32:32.463477+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
-      "seen_at": "2026-12-11T15:50:57.003703+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
-      "seen_at": "2026-12-11T15:51:02.313192+00:00"
-    },
-    {
-      "id": "https://www.espn.com/soccer/story/_/id/50717362/2027-womens-world-cup-draw-live-updates-uswnt",
-      "seen_at": "2026-12-11T15:51:10.205251+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
       "seen_at": "2026-12-12T23:31:41.653704+00:00"
@@ -94,6 +82,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-18T10:36:31.242856+00:00"
+    },
+    {
+      "id": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+      "seen_at": "2026-12-18T16:29:30.923635+00:00"
+    },
+    {
+      "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "seen_at": "2026-12-18T16:32:32.463477+00:00"
     }
   ],
   "published": {
