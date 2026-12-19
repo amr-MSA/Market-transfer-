@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-19T03:40:23.117703+00:00",
+  "updated_at": "2026-12-19T09:40:07.258351+00:00",
   "events": [],
   "articles": [
     {
@@ -90,6 +90,18 @@
     {
       "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "seen_at": "2026-12-18T16:32:32.463477+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+      "seen_at": "2026-12-19T09:39:04.309967+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+      "seen_at": "2026-12-19T09:39:16.453849+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+      "seen_at": "2026-12-19T09:40:07.258351+00:00"
     }
   ],
   "published": {
