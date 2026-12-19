@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-19T09:40:07.258351+00:00",
+  "updated_at": "2026-12-19T15:14:09.555687+00:00",
   "events": [],
   "articles": [
     {
@@ -102,6 +102,10 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
       "seen_at": "2026-12-19T09:40:07.258351+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+      "seen_at": "2026-12-19T15:14:09.555687+00:00"
     }
   ],
   "published": {
