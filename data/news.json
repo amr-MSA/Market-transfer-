@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-20T00:46:23.443476+00:00",
+  "updated_at": "2026-12-20T05:43:37.486787+00:00",
   "events": [],
   "articles": [
     {
@@ -94,6 +94,14 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
       "seen_at": "2026-12-19T15:14:09.555687+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-20T05:43:15.477016+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-20T05:43:37.486787+00:00"
     }
   ],
   "published": {
