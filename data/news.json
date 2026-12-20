@@ -1,12 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-20T05:43:37.486787+00:00",
+  "updated_at": "2026-12-20T11:12:18.090326+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
-      "seen_at": "2026-12-13T10:13:08.695143+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-14T01:55:40.970288+00:00"
@@ -102,6 +98,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-20T05:43:37.486787+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+      "seen_at": "2026-12-20T11:11:52.147632+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
+      "seen_at": "2026-12-20T11:12:07.134347+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+      "seen_at": "2026-12-20T11:12:18.090326+00:00"
     }
   ],
   "published": {
