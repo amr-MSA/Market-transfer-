@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-20T16:10:14.489666+00:00",
+  "updated_at": "2026-12-20T20:00:18.290757+00:00",
   "events": [],
   "articles": [
     {
@@ -122,6 +122,14 @@
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
       "seen_at": "2026-12-20T16:10:14.489666+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-20T19:59:54.991788+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-20T20:00:18.290757+00:00"
     }
   ],
   "published": {
