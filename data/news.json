@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-19T22:02:16.019528+00:00",
+  "updated_at": "2026-12-20T00:46:23.443476+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
-      "seen_at": "2026-12-12T23:31:41.653704+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-12T23:31:43.207913+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-12T23:31:44.650756+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
       "seen_at": "2026-12-13T10:13:08.695143+00:00"
