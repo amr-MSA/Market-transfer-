@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-20T11:12:18.090326+00:00",
+  "updated_at": "2026-12-20T16:10:14.489666+00:00",
   "events": [],
   "articles": [
     {
@@ -110,6 +110,18 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
       "seen_at": "2026-12-20T11:12:18.090326+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
+      "seen_at": "2026-12-20T16:09:29.435024+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "seen_at": "2026-12-20T16:09:57.716394+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+      "seen_at": "2026-12-20T16:10:14.489666+00:00"
     }
   ],
   "published": {
