@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-23T14:21:49.137888+00:00",
+  "updated_at": "2026-12-23T20:02:37.937666+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
-      "seen_at": "2026-12-16T17:30:25.800940+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
-      "seen_at": "2026-12-16T17:30:41.362206+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-16T17:31:41.014939+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
       "seen_at": "2026-12-16T23:33:13.665809+00:00"
@@ -138,6 +126,14 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
       "seen_at": "2026-12-23T14:21:49.137888+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-23T20:00:41.670212+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-23T20:02:37.937666+00:00"
     }
   ],
   "published": {
