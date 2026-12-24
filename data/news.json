@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-24T05:58:13.424851+00:00",
+  "updated_at": "2026-12-24T13:27:04.737542+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-17T10:21:12.062024+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-17T10:21:16.274243+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-17T10:21:17.951927+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
       "seen_at": "2026-12-17T20:50:48.219972+00:00"
@@ -142,6 +130,18 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
       "seen_at": "2026-12-24T05:58:13.424851+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "seen_at": "2026-12-24T13:26:36.697623+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-24T13:26:59.006705+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-24T13:27:04.737542+00:00"
     }
   ],
   "published": {
