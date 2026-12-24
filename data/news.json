@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-24T13:27:04.737542+00:00",
+  "updated_at": "2026-12-24T19:39:02.424892+00:00",
   "events": [],
   "articles": [
     {
@@ -142,6 +142,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-24T13:27:04.737542+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-24T19:37:53.260772+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "seen_at": "2026-12-24T19:38:05.262284+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "seen_at": "2026-12-24T19:39:02.424892+00:00"
     }
   ],
   "published": {
