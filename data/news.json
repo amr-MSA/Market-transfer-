@@ -1,12 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-25T03:26:15.573402+00:00",
+  "updated_at": "2026-12-25T10:57:45.203393+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-18T10:36:31.242856+00:00"
-    },
     {
       "id": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
       "seen_at": "2026-12-18T16:29:30.923635+00:00"
@@ -150,6 +146,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-25T03:26:15.573402+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "seen_at": "2026-12-25T10:56:52.166155+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "seen_at": "2026-12-25T10:57:45.203393+00:00"
     }
   ],
   "published": {
