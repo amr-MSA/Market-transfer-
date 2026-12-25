@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-25T17:29:27.389668+00:00",
+  "updated_at": "2026-12-25T22:05:53.565631+00:00",
   "events": [],
   "articles": [
     {
@@ -154,6 +154,10 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
       "seen_at": "2026-12-25T17:29:27.389668+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+      "seen_at": "2026-12-25T22:05:53.565631+00:00"
     }
   ],
   "published": {
