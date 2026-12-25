@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-24T23:45:46.901844+00:00",
+  "updated_at": "2026-12-25T03:26:15.573402+00:00",
   "events": [],
   "articles": [
     {
@@ -146,6 +146,10 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
       "seen_at": "2026-12-24T19:39:02.424892+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-25T03:26:15.573402+00:00"
     }
   ],
   "published": {
