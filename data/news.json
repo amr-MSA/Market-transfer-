@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-25T10:57:45.203393+00:00",
+  "updated_at": "2026-12-25T17:29:27.389668+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
-      "seen_at": "2026-12-18T16:29:30.923635+00:00"
-    },
-    {
-      "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "seen_at": "2026-12-18T16:32:32.463477+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
       "seen_at": "2026-12-19T09:39:04.309967+00:00"
@@ -154,6 +146,14 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
       "seen_at": "2026-12-25T10:57:45.203393+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-25T17:29:13.745794+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "seen_at": "2026-12-25T17:29:27.389668+00:00"
     }
   ],
   "published": {

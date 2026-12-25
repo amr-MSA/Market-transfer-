@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T10:58:44.783811+00:00",
+  "updated_at": "2026-12-25T17:29:55.691774+00:00",
   "people": {
     "P0000001": {
       "person_id": "P0000001",
@@ -1011,7 +1011,7 @@
       ],
       "current_stats": null,
       "identity_source_url": "https://www.wikidata.org/wiki/Q135950093",
-      "identity_verified_at": "2026-12-25T10:58:44.783170+00:00",
+      "identity_verified_at": "2026-12-25T17:29:55.690463+00:00",
       "identity_status": "VERIFIED",
       "card_message_id": 23,
       "created_at": "2026-11-06T17:28:08.518349+00:00"
