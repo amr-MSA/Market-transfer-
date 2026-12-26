@@ -1,24 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-26T08:46:45.971827+00:00",
+  "updated_at": "2026-12-26T15:21:05.493563+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-      "seen_at": "2026-12-19T09:39:04.309967+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-      "seen_at": "2026-12-19T09:39:16.453849+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-      "seen_at": "2026-12-19T09:40:07.258351+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-      "seen_at": "2026-12-19T15:14:09.555687+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-20T05:43:15.477016+00:00"
@@ -178,6 +162,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-26T08:46:45.971827+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "seen_at": "2026-12-26T15:19:30.135090+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-26T15:21:05.493563+00:00"
     }
   ],
   "published": {
