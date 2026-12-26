@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-26T15:21:05.493563+00:00",
+  "updated_at": "2026-12-26T19:29:55.888011+00:00",
   "events": [],
   "articles": [
     {
@@ -170,6 +170,10 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-26T15:21:05.493563+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+      "seen_at": "2026-12-26T19:29:55.888011+00:00"
     }
   ],
   "published": {
