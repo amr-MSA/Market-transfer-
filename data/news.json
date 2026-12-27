@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-27T09:00:10.455530+00:00",
+  "updated_at": "2026-12-27T16:00:04.284586+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
-      "seen_at": "2026-12-20T11:11:52.147632+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
-      "seen_at": "2026-12-20T11:12:07.134347+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
-      "seen_at": "2026-12-20T11:12:18.090326+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
       "seen_at": "2026-12-20T16:09:29.435024+00:00"
@@ -194,6 +182,10 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-27T09:00:10.455530+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "seen_at": "2026-12-27T16:00:04.284586+00:00"
     }
   ],
   "published": {
