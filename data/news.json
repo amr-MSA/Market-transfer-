@@ -1,28 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-27T16:00:04.284586+00:00",
+  "updated_at": "2026-12-27T20:29:09.510247+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-      "seen_at": "2026-12-20T16:09:29.435024+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
-      "seen_at": "2026-12-20T16:09:57.716394+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-      "seen_at": "2026-12-20T16:10:14.489666+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-20T19:59:54.991788+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-20T20:00:18.290757+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
       "seen_at": "2026-12-21T02:17:37.968700+00:00"
@@ -186,6 +166,14 @@
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
       "seen_at": "2026-12-27T16:00:04.284586+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "seen_at": "2026-12-27T20:28:48.163125+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "seen_at": "2026-12-27T20:29:09.510247+00:00"
     }
   ],
   "published": {
