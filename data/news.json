@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-29T16:00:37.733056+00:00",
+  "updated_at": "2026-12-29T22:04:28.141821+00:00",
   "events": [],
   "articles": [
     {
@@ -206,6 +206,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-29T16:00:37.733056+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+      "seen_at": "2026-12-29T22:04:14.587050+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+      "seen_at": "2026-12-29T22:04:28.141821+00:00"
     }
   ],
   "published": {
