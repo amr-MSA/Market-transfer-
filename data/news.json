@@ -1,6 +1,6 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-28T16:38:33.629718+00:00",
+  "updated_at": "2026-12-29T00:48:26.076603+00:00",
   "events": [],
   "articles": [
     {
@@ -182,6 +182,18 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-28T16:38:33.629718+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "seen_at": "2026-12-29T00:47:48.311871+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+      "seen_at": "2026-12-29T00:48:07.223584+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-29T00:48:26.076603+00:00"
     }
   ],
   "published": {
