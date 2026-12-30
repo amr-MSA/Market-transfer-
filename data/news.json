@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-30T09:52:52.552074+00:00",
+  "updated_at": "2026-12-30T17:21:34.502413+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-23T14:20:35.296458+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-23T14:21:41.623289+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
-      "seen_at": "2026-12-23T14:21:49.137888+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-23T20:00:41.670212+00:00"
@@ -218,6 +206,14 @@
     {
       "id": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
       "seen_at": "2026-12-30T09:52:52.552074+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-30T17:21:25.348786+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+      "seen_at": "2026-12-30T17:21:34.502413+00:00"
     }
   ],
   "published": {
