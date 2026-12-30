@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-30T17:21:34.502413+00:00",
+  "updated_at": "2026-12-30T22:51:41.148893+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-23T20:00:41.670212+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-23T20:02:37.937666+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
       "seen_at": "2026-12-24T00:09:32.124829+00:00"
@@ -214,6 +206,14 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
       "seen_at": "2026-12-30T17:21:34.502413+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-30T22:51:10.810239+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-30T22:51:41.148893+00:00"
     }
   ],
   "published": {
