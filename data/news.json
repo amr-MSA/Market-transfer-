@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-31T10:48:03.776728+00:00",
+  "updated_at": "2026-12-31T18:16:54.869942+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "seen_at": "2026-12-24T13:26:36.697623+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-24T13:26:59.006705+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-24T13:27:04.737542+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-24T19:37:53.260772+00:00"
@@ -214,6 +202,14 @@
     {
       "id": "https://www.espn.com/soccer/story/_/id/50923768/bruno-fernandes-marcus-rashford-man-united",
       "seen_at": "2026-12-31T10:48:03.776728+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+      "seen_at": "2026-12-31T18:15:09.720106+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2026-12-31T18:16:54.869942+00:00"
     }
   ],
   "published": {
