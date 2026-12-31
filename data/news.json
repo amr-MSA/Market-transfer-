@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2026-12-31T18:16:54.869942+00:00",
+  "updated_at": "2026-12-31T23:41:08.501821+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-24T19:37:53.260772+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-      "seen_at": "2026-12-24T19:38:05.262284+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
-      "seen_at": "2026-12-24T19:39:02.424892+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-25T03:26:15.573402+00:00"
@@ -210,6 +198,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-31T18:16:54.869942+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "seen_at": "2026-12-31T23:40:54.410560+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "seen_at": "2026-12-31T23:41:08.501821+00:00"
     }
   ],
   "published": {

@@ -23,5 +23,30 @@
       "recommendation": "تُنشر بوسم Here We Go فقط، مع انتظار تأكيد رسمي ودون تقديمها كإعلان رسمي.",
       "summary": "JJ Gabriel إلى Real Madrid — المرحلة: Here We Go غير رسمي بعد."
     }
+  },
+  {
+    "transfer_id": "57c4d0c3f2f5d7a216f2",
+    "player": "JJ Gabriel",
+    "to_club": "Real Madrid",
+    "from_club": "Man United",
+    "extraction_method": "gemini",
+    "fabrizio_url": "https://t.me/FabrizioRomanoTG/69954",
+    "fabrizio_text": "🚨 EXCLUSIVE: Real Madrid sign and seal JJ Gabriel deal, here we go! ⚪️ 💣 Agreement confirmed also club to club with Man United on fee; no legal action and all sorted between clubs. JJ has signed his contract and becomes Real Madrid planed from Jan 1st as planned. https://t.co/OLjAIUBqlJ — Fabrizio Romano ( @FabrizioRomano ) Dec 31, 2026",
+    "fabrizio_image_url": null,
+    "discovered_at": "2026-12-31T23:41:51.892108+00:00",
+    "status": "WAITING_OFFICIAL",
+    "official_sent": false,
+    "official_delivery": {},
+    "unconfirmed_sent": false,
+    "unconfirmed_delivery": {},
+    "analysis": {
+      "category": "تحليل صفقة",
+      "stage": "Here We Go غير رسمي بعد",
+      "status": "HERE_WE_GO",
+      "status_score": 75,
+      "risk": "متوسط؛ الإعلان الرسمي لم يصدر بعد",
+      "recommendation": "تُنشر بوسم Here We Go فقط، مع انتظار تأكيد رسمي ودون تقديمها كإعلان رسمي.",
+      "summary": "JJ Gabriel من Man United إلى Real Madrid — المرحلة: Here We Go غير رسمي بعد."
+    }
   }
 ]
