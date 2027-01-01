@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2027-01-01T04:01:57.558729+00:00",
+  "updated_at": "2027-01-01T12:37:25.648815+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "seen_at": "2026-12-25T10:56:52.166155+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-      "seen_at": "2026-12-25T10:57:45.203393+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-25T17:29:13.745794+00:00"
@@ -202,6 +194,10 @@
     {
       "id": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
       "seen_at": "2026-12-31T23:41:08.501821+00:00"
+    },
+    {
+      "id": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "seen_at": "2027-01-01T12:37:25.648815+00:00"
     }
   ],
   "published": {
