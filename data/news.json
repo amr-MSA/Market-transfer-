@@ -1,16 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2027-01-02T01:26:29.659037+00:00",
+  "updated_at": "2027-01-02T08:03:05.471437+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-      "seen_at": "2026-12-26T02:15:38.083360+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "seen_at": "2026-12-26T02:15:49.207313+00:00"
-    },
     {
       "id": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
       "seen_at": "2026-12-26T08:46:16.958443+00:00"
@@ -206,6 +198,10 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2027-01-02T01:26:29.659037+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2027-01-02T08:03:05.471437+00:00"
     }
   ],
   "published": {
