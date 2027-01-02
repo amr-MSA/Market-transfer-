@@ -1,20 +1,8 @@
 {
   "week_start": null,
-  "updated_at": "2027-01-02T15:15:17.371528+00:00",
+  "updated_at": "2027-01-02T20:06:54.898806+00:00",
   "events": [],
   "articles": [
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-      "seen_at": "2026-12-26T15:19:30.135090+00:00"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "seen_at": "2026-12-26T15:21:05.493563+00:00"
-    },
-    {
-      "id": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-      "seen_at": "2026-12-26T19:29:55.888011+00:00"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2026-12-26T22:57:47.301971+00:00"
@@ -190,6 +178,14 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
       "seen_at": "2027-01-02T08:03:05.471437+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c5gmmgrpp7n4o?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2027-01-02T20:06:52.867471+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4e82rpo?at_medium=RSS&at_campaign=rss",
+      "seen_at": "2027-01-02T20:06:54.898806+00:00"
     }
   ],
   "published": {
